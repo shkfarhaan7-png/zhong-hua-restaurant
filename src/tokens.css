@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+  --night: #191919;
+  --ink: #1a1915;
+  --ink-soft: #211d16;
+  --paper: #f2e4cc;
+  --paper-deep: #e1d1b8;
+  --cream: #f2e4cc;
+  --body-on-dark: #d6c8b3;
+  --muted-on-dark: #b7aa95;
+  --orange: #c93d06;
+  --orange-hover: #e65316;
+  --price: #f47c45;
+  --hairline: rgb(242 228 204 / 20%);
+  --display: "Cormorant Garamond", Georgia, serif;
+  --sans: "Arimo", Arial, sans-serif;
+  --radius-control: 2px;
+  --radius-card: 18px;
+  --space-unit: 8px;
+  --content-max: 1224px;
+  --page-gutter: clamp(24px, 7.5vw, 108px);
+  --ease-reference: cubic-bezier(.44, 0, .56, 1);
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --duration-ui: 200ms;
+}
